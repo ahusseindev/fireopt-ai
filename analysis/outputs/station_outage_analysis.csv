@@ -1,0 +1,6 @@
+Disabled_Station,Station_Name,New_Total_Z,Z_Increase,Backup_Stations_Opened,Shortage_Trucks,Shortage_Teams
+S3,Nasr City / Heliopolis,61003.67,459.93,"S1, S2, S4, S5, S6",9.0,8.0
+S5,Sayeda Zeinab / Old Cairo,60833.13,289.39,"S1, S2, S3, S4, S6",9.0,8.0
+S2,Shubra / Rod El-Farag,60792.54,248.8,"S1, S3, S4, S5, S6",9.0,8.0
+S4,Ain Shams / Matareya,60709.18,165.44,"S1, S2, S3, S5, S6",9.0,8.0
+S6,Maadi / Basatin,60649.78,106.04,"S1, S2, S3, S4, S5",9.0,8.0

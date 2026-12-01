@@ -1,0 +1,8 @@
+Scenario,Total_Z,Delta_Z_%,Open_Stations_Count,Open_Stations,Fixed_Cost,Response_Time_Cost,Shortage_Penalty,Delay_Penalty,Avg_Travel_Time_Min,Delta_Time_%,Total_HighRisk_Delay_Min,Shortage_Trucks,Shortage_Teams,Integrality_Gap
+0. Base Case,60543.74,0.0,5,"S2, S3, S4, S5, S6",5200.0,88.96,55224.0,30.78,12.93,0.0,2.6,9.0,8.0,307.06
+1. Trucks +20%,36995.56,-38.89,5,"S2, S3, S4, S5, S6",5200.0,88.56,31707.0,0.0,14.45,11.76,0.0,4.0,8.0,206.82
+2. Rescue Teams +20%,37117.09,-38.69,5,"S2, S3, S4, S5, S6",5200.0,88.31,31798.0,30.78,13.01,0.62,2.6,9.0,3.0,285.41
+3. Outage (S3),61003.67,0.76,5,"S1, S2, S4, S5, S6",5630.0,74.04,55224.0,75.64,13.32,3.02,6.3,9.0,8.0,513.75
+4. High Risk Surge,124664.54,105.91,5,"S1, S2, S3, S4, S5",5370.0,94.44,119093.0,107.1,13.06,1.01,6.3,15.0,13.0,501.12
+5. Simultaneous Incidents,154121.11,154.56,5,"S1, S2, S3, S4, S5",5370.0,81.52,148564.0,105.59,12.58,-2.71,8.7,18.0,14.0,497.0
+6. Worst-Case (S3 + Surge),118691.91,96.04,5,"S1, S2, S4, S5, S6",5630.0,80.35,112710.0,271.56,12.52,-3.17,21.5,15.0,12.0,659.47
