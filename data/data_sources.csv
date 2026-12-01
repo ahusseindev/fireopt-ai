@@ -1,0 +1,19 @@
+item,value_used,status,source_or_note
+Fires in Cairo Governorate 2023,5993 per year (13.2% of Egypt 45435),VERIFIED (official),CAPMAS Annual Report of Fire Accidents 2023 via Egypt Today / Youm7
+Fires in Cairo Governorate 2021,6132 (11.9% of 51533),VERIFIED (official),CAPMAS 2021 report (censusinfo.capmas.gov.eg)
+Monthly pattern of fires 2023,May 5067 (11.2%); June 4365 (9.6%); Dec 2671 (5.9%),VERIFIED (official),CAPMAS 2023 report via Youm7 / Elwatan; other months interpolated
+Where fires happen 2023,residential buildings 39.2%; garbage/waste land 37.6%,VERIFIED (official),CAPMAS 2023 report
+Causes 2023,cigarettes/matches 31.2%; electrical short circuit 18.4%; accidental 22.3%; negligence 11%,VERIFIED (official),CAPMAS 2023 report
+Fire stations nationwide,968 at end of 2020 (920 in 2011),VERIFIED,CAPMAS data cited by ARIJ investigation
+Cairo governorate population,10203693 (Jan-2023); 38 districts (ahya),VERIFIED,CAPMAS via Wikipedia: Cairo Governorate
+District populations: Ain Shams 657226; El-Matareya 644436; El-Marg 854284; El-Basatin 529875; Maadi 94777; El-Mokattam 239750; El-Amreya 163206; El-Gamaliya 38908; Abdeen 40450; New Cairo 1 136271,as listed,VERIFIED,CAPMAS Jan-2023 via Wikipedia
+District populations: Zawya El-Hamra 341866; Hadayek El-Kobba 339612; Rod El-Farag 156505; El-Waily 85217; Old Cairo 268920,as listed,VERIFIED,CAPMAS 2023 via citypopulation.de
+"Industrial zones in El-Marg, El-Sharabiya, Maasara, Torah, 15 May",used for industrial_share,VERIFIED,GAFI list via Wikipedia: Cairo Governorate
+Training history: 200 neighbourhoods x 120 months = 24000 rows,"simulated; totals calibrated to 5993 fires/yr, real monthly pattern",SIMULATED (calibrated),Individual fire records are not public; CAPMAS microdata by governorate only
+Area / density per district,density_est column,ESTIMATE,Area per qism not retrieved; replace with CAPMAS/GIS areas
+District and station coordinates,approximate centres,ASSUMPTION,Confirm on Google Maps
+building_age / narrow_streets / hydrant / waste_land / past_incidents per district,expert estimates,ASSUMPTION,General knowledge of each area; replace with real data if obtained
+Travel times,haversine x1.3 / 30 km/h + 1 min,ESTIMATE,Replace with OSRM or Google Distance Matrix
+"Fixed costs, capacities, fleet N",costs 870-1300; N = 75% of demand; caps = 120% of N,ASSUMPTION,Agree final values with the Dr. / Modeling team
+Other params,"alpha 1, L 2, theta 0.5, T_max 15, Q 20, P = 10 x max f",TEAM FILE,From team params file
+Demand formula,"ceil(4 or 3 x risk x density / 30000), min 1",MODELLING ASSUMPTION,Agreed formula

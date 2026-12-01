@@ -1,0 +1,11 @@
+{
+  "N_trucks": 26,
+  "N_teams": 23,
+  "alpha": 1,
+  "L": 2,
+  "theta": 0.5,
+  "T_max": 15,
+  "Q": 20,
+  "P_trucks": 13000,
+  "P_teams": 13000
+}

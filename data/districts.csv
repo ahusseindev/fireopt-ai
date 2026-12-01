@@ -1,0 +1,16 @@
+district_id,name,lat,lon,population_density,risk_score,demand_trucks,demand_teams
+D01,Zawya El-Hamra,30.105,31.29,62000,0.595,5,4
+D02,Hadayek El-Kobba,30.088,31.283,38000,0.394,2,2
+D03,Rod El-Farag,30.106,31.242,30000,0.391,2,2
+D04,Ain Shams,30.131,31.32,48000,0.624,4,3
+D05,El-Matareya,30.119,31.314,52000,0.604,5,4
+D06,El-Marg,30.15,31.34,12000,0.337,1,1
+D07,El-Amreya,30.11,31.27,26000,0.344,2,1
+D08,El-Waily,30.075,31.276,34000,0.592,3,3
+D09,El-Gamaliya (Islamic Cairo),30.048,31.262,30000,0.667,3,3
+D10,Abdeen (Downtown),30.042,31.248,24000,0.466,2,2
+D11,Old Cairo,30.005,31.23,22000,0.491,2,2
+D12,El-Basatin,29.99,31.265,16000,0.339,1,1
+D13,Maadi,29.96,31.26,9000,0.05,1,1
+D14,El-Mokattam,30.02,31.3,7000,0.05,1,1
+D15,New Cairo 1,30.03,31.47,3500,0.05,1,1

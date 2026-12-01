@@ -1,0 +1,7 @@
+station_id,name,lat,lon,fixed_cost,cap_trucks,cap_teams
+S1,Ramses / Downtown,30.062,31.246,1300,7,6
+S2,Shubra / Rod El-Farag,30.105,31.245,1040,5,5
+S3,Nasr City / Heliopolis,30.075,31.33,870,5,4
+S4,Ain Shams / Matareya,30.128,31.315,1210,6,5
+S5,Sayeda Zeinab / Old Cairo,30.03,31.235,950,5,5
+S6,Maadi / Basatin,29.98,31.26,1130,5,4
